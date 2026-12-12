@@ -40,3 +40,112 @@ Its major components include:
 * Communication: Transfers multimedia data through networks.
 * Output: Presents information through monitors, speakers, and other output devices.
 
+## 3. Procedure
+
+The following steps were performed to complete the laboratory objectives.
+
+### Step 1: Create or Log in to a GitHub Account
+
+1. Open a web browser.
+2. Visit [GitHub](https://github.com).
+3. Click on the **Sign Up** option if you do not have an account.
+4. Enter your email address, password, and username.
+5. Complete the account verification process.
+6. If you already have an account, click **Sign In**.
+7. Successfully log in to your GitHub account.
+
+### Step 2: Join the Discord Server
+
+1. Open the Discord application or visit [Discord](https://discord.com).
+2. Create a Discord account or log in to an existing account.
+3. Obtain the Discord invitation link provided by the instructor.
+4. Open the invitation link.
+5. Click **Join Server**.
+6. Successfully join the designated MMS Discord server.
+
+### Step 3: Join the GitHub Organization and Create a Private Repository
+
+**A. Joining the GitHub Organization**
+
+1. Log in to your GitHub account.
+2. Open the organization invitation link provided by the instructor.
+3. Accept the invitation to join the organization.
+4. Verify that the organization appears in your GitHub account.
+
+**B. Creating a Private Repository**
+
+1. Open your GitHub account.
+2. Navigate to the designated GitHub organization.
+3. Click on the **Repositories** section.
+4. Select **New** to create a repository.
+5. Enter an appropriate repository name.
+6. Select **Private** under repository visibility.
+7. Click **Create Repository**.
+8. Verify that the private repository has been created successfully.
+
+### Step 4: Add a Webhook to the GitHub Repository
+
+1. Open the newly created GitHub repository.
+2. Navigate to the **Settings** section.
+3. Select **Webhooks** from the left sidebar.
+4. Click **Add Webhook**.
+5. Enter the webhook URL provided or configured for the MMS lab environment.
+6. Select `application/json` as the content type.
+7. Select the required events that should trigger the webhook.
+8. Click **Add Webhook** to save the configuration.
+9. Verify that the webhook has been added successfully.
+
+### Step 5: Add the Logsheet and Lab Report
+
+1. Open the created GitHub repository.
+2. Create a folder named `Lab-01`.
+3. Upload the completed Lab-01 logsheet.
+4. Upload this Lab-01 report.
+5. Create a `README.md` file inside the Lab-01 folder.
+6. Add the necessary information about the laboratory exercise.
+7. Commit the uploaded files to the repository.
+8. Verify that all files are visible in the repository.
+
+## 4. Output
+
+The following outputs were obtained after successfully completing the laboratory tasks.
+
+### Figure 1: GitHub Account Login
+
+Successfully logged in to the GitHub account.
+
+![GitHub Account](Images/github-login.png)
+
+### Figure 2: Discord Server Membership
+
+Successfully joined the designated MMS Discord server.
+
+![Discord Server](Images/discord-server.png)
+
+### Figure 3: GitHub Organization Membership
+
+Successfully joined the GitHub organization.
+
+![GitHub Organization](Images/github-organization.png)
+
+### Figure 4: Private Repository Creation
+
+Successfully created a private repository under the GitHub organization.
+
+![Private Repository](Images/private-repository.png)
+
+### Figure 5: GitHub Webhook Configuration
+
+Successfully added and configured a webhook in the GitHub repository.
+
+![GitHub Webhook](Images/webhook.png)
+
+### Figure 6: Lab-01 Repository Structure
+
+Successfully created the Lab-01 folder and uploaded the README.md, logsheet, and lab report.
+
+![Repository Structure](Images/repository-structure.png)
+
+### Result
+
+All the specified laboratory objectives were completed successfully. The GitHub account, Discord server membership, organization membership, private repository, webhook configuration, and laboratory documentation were set up as required.
