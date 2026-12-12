@@ -149,3 +149,11 @@ Successfully created the Lab-01 folder and uploaded the README.md, logsheet, and
 ### Result
 
 All the specified laboratory objectives were completed successfully. The GitHub account, Discord server membership, organization membership, private repository, webhook configuration, and laboratory documentation were set up as required.
+
+## 5. Conclusion
+
+In this laboratory exercise, I became familiar with the MMS lab environment and learned how to use GitHub and Discord for communication and collaboration. I successfully created and logged in to my GitHub account, joined the designated Discord server and GitHub organization, and created a private repository.
+
+Furthermore, I learned how to configure a webhook, organize repository files, and upload the Lab-01 logsheet and lab report. I also gained basic knowledge of GitHub repository management and the use of README.md files for documenting laboratory activities.
+
+Overall, this laboratory helped me develop practical skills in online collaboration, repository management, and documentation, which will be useful in future multimedia laboratory exercises.
