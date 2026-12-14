@@ -1,4 +1,4 @@
-# Lab 2: Sound Synthesis and Manipulation Using Python
+# Title: Sound Synthesis and Manipulation Using Python
 
 ## Objectives
 The main objectives of this laboratory experiment are:
